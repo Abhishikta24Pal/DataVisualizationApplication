@@ -6,33 +6,28 @@ The Data Visualization App is a JavaFX-based application that allows users to vi
 
 Features
 
-Simple and interactive UI built with JavaFX.
+•	Simple and interactive UI built with JavaFX.
 
-Supports multiple chart types:
-Bar Chart
-Line Chart
-Pie Chart
+•	Supports multiple chart types:
+o	Bar Chart
+o	Line Chart
+o	Pie Chart
 
-Allows users to:
+•	Allows users to:
 
-Select chart type from dropdown
+o	Select chart type from dropdown
 
-View charts based on sample data
+o	View charts based on sample data
 
-Lightweight and fast execution without external libraries.
+o	Lightweight and fast execution without external libraries.
 
 How It Works
 
-User selects a chart type from the dropdown menu.
+•	User selects a chart type from the dropdown menu.
 
-The app displays the corresponding chart with sample data.
+•	The app displays the corresponding chart with sample data.
 
-Future versions will include:
-
-File upload support for CSV/Excel data.
-
-Export charts as images.
 
 Technologies Used
-Java 24
-JavaFX (openjfx 24)
+•	Java 24
+•	JavaFX (openjfx 24)
