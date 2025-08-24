@@ -1,8 +1,4 @@
-Data Visualization Application
-
-Overview
-
-The Data Visualization App is a JavaFX-based application that allows users to visualize data in different chart formats. It provides an interactive interface to display bar charts, line charts, and pie charts using either sample data or data provided by the user.
+Data Visualization Application: The Data Visualization App is a JavaFX-based application that allows users to visualize data in different chart formats. It provides an interactive interface to display bar charts, line charts, and pie charts using either sample data or data provided by the user.
 
 Features
 
